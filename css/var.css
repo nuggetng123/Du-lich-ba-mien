@@ -1,6 +1,6 @@
 /* 
 ================================================================================
-TABLE OF CONTENTS (MỤC LỤC TỆP CSS HỢP NHẤT)
+TABLE OF CONTENTS
 ================================================================================
 1. ROOT VARIABLES (Khai báo biến hệ thống)
 2. BASE & RESET (Quy tắc cơ bản & Reset CSS)
@@ -12,6 +12,7 @@ TABLE OF CONTENTS (MỤC LỤC TỆP CSS HỢP NHẤT)
 8. CONSULTATION FORM & TOAST (Form tư vấn & Thông báo)
 9. FOOTER (Chân trang)
 10. RESPONSIVE (Tối ưu giao diện di động)
+11. BACK TO TOP BUTTON (Nút quay lại đầu trang)
 ================================================================================
 */
 
@@ -564,5 +565,64 @@ caption {
 
   .consultation-card {
     padding: 1.5rem;
+  }
+}
+
+/* =============================================================================
+   11. BACK TO TOP BUTTON (Nút quay lại đầu trang)
+   ============================================================================= */
+   /* Cuộn mượt toàn trang */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Nút quay lại đầu trang */
+#backToTop {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background-color: #2e7d32; /* Màu xanh lá chủ đạo, có thể đổi theo màu web của bạn */
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  
+  /* Ẩn mặc định khi ở đầu trang */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease, background-color 0.2s ease;
+}
+
+/* Trạng thái hiện nút khi cuộn xuống */
+#backToTop.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+#backToTop:hover {
+  background-color: #1b5e20;
+  transform: translateY(-3px);
+}
+
+#backToTop:active {
+  transform: scale(0.95);
+}
+
+/* Thu gọn nhẹ trên màn hình điện thoại */
+@media (max-width: 600px) {
+  #backToTop {
+    bottom: 16px;
+    right: 16px;
+    width: 42px;
+    height: 42px;
   }
 }
