@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8">
+		<title>Giới thiệu tour</title>
+		<link rel="stylesheet" href="css/var.css">
+		<script type="module" src="js/main.js" defer></script>
+	</head> 
+	<body>
+		<!-- Thanh điều hướng -->
+        <header class="navbar">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="EcoTravel Logo">
+                <span>EcoTravel</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="about.html">Giới thiệu</a></li>
+                <li><a href="tours.html">Danh sách Tour</a></li>
+                <li><a href="contact.html">Liên hệ</a></li>
+            </ul>
+        </header>
+
+		<main class="container">
+	
+			<!-- Hero Banner nhỏ -->
+			<section class="tours-hero eco-card">
+				<h1>Khám Phá Các Hành Trình Xanh</h1>
+				<p>Lựa chọn chuyến đi sinh thái phù hợp với sở thích của bạn và gia đình.</p>
+			</section>
+
+			<!-- Thanh công cụ lọc miền -->
+			<div class="tour-filter-bar">
+				<button class="filter-btn active" data-filter="all">Tất cả Tour</button>
+				<button class="filter-btn" data-filter="nam">Miền Nam</button>
+				<button class="filter-btn" data-filter="trung">Miền Trung</button>
+				<button class="filter-btn" data-filter="bac">Miền Bắc</button>
+			</div>
+
+			<!-- Lưới danh sách Tour (Thêm thuộc tính data-region cho mỗi article) -->
+			<section class="tours-grid" id="tours-grid-container">
+			
+				<!-- MIỀN NAM -->
+				<article class="eco-card tour-card" data-region="nam">
+					<div class="tour-badge">Sông Nước Miền Tây</div>
+					<div class="tour-content">
+						<h3>🚣 Hành Trình Sinh Thái Cồn Phụng - Bến Tre</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 1 Ngày | 📍 <strong>Điểm đến:</strong> Cồn Phụng, Bến Tre</p>
+						<p class="tour-desc">Chèo xuồng xuôi theo các kênh rạch rợp bóng dừa nước, tham quan di tích Đạo Dừa, trải nghiệm làm kẹo dừa truyền thống và thưởng thức trái cây nhiệt đới tại vườn.</p>
+						<div class="tour-footer">
+							<span class="tour-price">850.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="eco-card tour-card" data-region="nam">
+					<div class="tour-badge">Trekking & Thú Đêm</div>
+					<div class="tour-content">
+						<h3>🌲 Khám Phá Rừng Nguyên Sinh Cát Tiên</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 2 Ngày 1 Đêm | 📍 <strong>Điểm đến:</strong> VQG Cát Tiên, Đồng Nai</p>
+						<p class="tour-desc">Trekking dưới tán cây Tung cổ thụ ngàn năm, đi xe mui trần xem thú hoang dã đi ăn đêm tại trảng cỏ Bàu Sấu và tìm hiểu công tác bảo tồn động vật hoang dã.</p>
+						<div class="tour-footer">
+							<span class="tour-price">2.450.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="eco-card tour-card" data-region="nam">
+					<div class="tour-badge">Lá Phổi Xanh Sài Gòn</div>
+					<div class="tour-content">
+						<h3>🐊 Khám Phá Rừng Ngập Mặn Cần Giờ</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 1 Ngày | 📍 <strong>Điểm đến:</strong> Khu dự trữ sinh quyển Cần Giờ, TP.HCM</p>
+						<p class="tour-desc">Đi cano xuyên qua rừng đước ngập mặn xanh ngút ngàn, chinh phục đỉnh tháp Tang Bồng ngắm toàn cảnh khu sinh quyển và trải nghiệm câu cá sấu, thăm đàn khỉ tự nhiên.</p>
+						<div class="tour-footer">
+							<span class="tour-price">950.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="eco-card tour-card" data-region="nam">
+					<div class="tour-badge">Biển Đảo Nguyên Sơ</div>
+					<div class="tour-content">
+						<h3>🌊 Khám Phá Khu Bảo Tồn Biển Hòn Bà</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 2 Ngày 1 Đêm | 📍 <strong>Điểm đến:</strong> Quần đảo Nam Du / Hòn Sơn, Kiên Giang</p>
+						<p class="tour-desc">Lênh đênh tàu khám phá các hòn đảo hoang sơ, tắm biển tại bãi cát trắng mịn, lặn ngắm hệ sinh thái dưới nước và thưởng thức nhum biển nướng mỡ hành.</p>
+						<div class="tour-footer">
+							<span class="tour-price">2.650.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="eco-card tour-card" data-region="nam">
+					<div class="tour-badge">Rừng Tràm & Chim Trời</div>
+					<div class="tour-content">
+						<h3>🦜 Xuyên Rừng Tràm Trà Sư Mùa Nước Nổi</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 2 Ngày 1 Đêm | 📍 <strong>Điểm đến:</strong> An Giang</p>
+						<p class="tour-desc">Đi tắc ráng len lỏi qua những thảm bèo xanh mướt phủ kín rừng tràm, ngắm nhìn hàng ngàn con chim quý hiếm làm tổ và thưởng thức lẩu mắm miền Tây đậm vị.</p>
+						<div class="tour-footer">
+							<span class="tour-price">1.950.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<!-- MIỀN TRUNG -->
+				<article class="eco-card tour-card" data-region="trung">
+					<div class="tour-badge">Thám Hiểm Hang Động</div>
+					<div class="tour-content">
+						<h3>🦇 Hành Trình Di Sản Phong Nha - Kẻ Bàng</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 2 Ngày 1 Đêm | 📍 <strong>Điểm đến:</strong> Phong Nha, Quảng Bình</p>
+						<p class="tour-desc">Ngồi thuyền dọc sông Son vào thăm Động Phong Nha huyền ảo, khám phá vẻ đẹp kỳ vĩ của Động Thiên Đường và hòa mình vào làn nước xanh ngọc tại sông Chày - Hang Tối.</p>
+						<div class="tour-footer">
+							<span class="tour-price">3.200.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="eco-card tour-card" data-region="trung">
+					<div class="tour-badge">Chinh Phục Đỉnh Cao</div>
+					<div class="tour-content">
+						<h3>⛰️ Hùng Vĩ Thiên Nhiên VQG Bạch Mã</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 2 Ngày 1 Đêm | 📍 <strong>Điểm đến:</strong> VQG Bạch Mã, Thừa Thiên Huế</p>
+						<p class="tour-desc">Chinh phục đỉnh Hải Vọng Đài ngắm mây vờn biển, trekking khám phá hệ thống Ngũ Hồ trong trẻo và ngắm ngọn thác Đỗ Quyên hùng vĩ cao hơn 300m.</p>
+						<div class="tour-footer">
+							<span class="tour-price">2.850.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="eco-card tour-card" data-region="trung">
+					<div class="tour-badge">Bảo Tồn Đa Dạng Sinh Học</div>
+					<div class="tour-content">
+						<h3>🐒 Tầm Nhìn Xanh Bán Đảo Sơn Trà</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 1 Ngày | 📍 <strong>Điểm đến:</strong> Khu BTTN Sơn Trà, Đà Nẵng</p>
+						<p class="tour-desc">Trekking ngắm loài "nữ hoàng linh trưởng" Voọc chà vá chân đúp trong tự nhiên, thăm Cây Đa ngàn năm và lặn ngắm san hô tại khu vực Bãi Bắt, Bãi Rạn.</p>
+						<div class="tour-footer">
+							<span class="tour-price">1.150.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="eco-card tour-card" data-region="trung">
+					<div class="tour-badge">Cao Nguyên Xanh</div>
+					<div class="tour-content">
+						<h3>☕ Trải Nghiệm Sinh Thái & Văn Hóa Đắk Lắk</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 3 Ngày 2 Đêm | 📍 <strong>Điểm đến:</strong> Buôn Ma Thuột, Đắk Lắk</p>
+						<p class="tour-desc">Khám phá hệ sinh thái VQG Yok Đôn, trải nghiệm đi bộ thân thiện với voi, tìm hiểu quy trình canh tác cà phê hữu cơ và chiêm ngưỡng cụm thác Dray Nur - Dray Sáp hùng vĩ.</p>
+						<div class="tour-footer">
+							<span class="tour-price">3.100.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="eco-card tour-card" data-region="trung">
+					<div class="tour-badge">Đảo Xanh & Rùa Biển</div>
+					<div class="tour-content">
+						<h3>🐢 Hành Trình Xanh Đảo Cù Lao Chàm</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 2 Ngày 1 Đêm | 📍 <strong>Điểm đến:</strong> Cù Lao Chàm, Quảng Nam</p>
+						<p class="tour-desc">Tham gia tour sinh thái nói không với túi nilon, lặn ngắm rặng san hô thuộc khu dự trữ sinh quyển thế giới và thưởng thức hải sản tươi ngon cùng người dân chài.</p>
+						<div class="tour-footer">
+							<span class="tour-price">2.350.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<!-- MIỀN BẮC -->
+				<article class="eco-card tour-card" data-region="bac">
+					<div class="tour-badge">Rừng Đại Ngàn</div>
+					<div class="tour-content">
+						<h3>🌳 Hành Trình Nguyên Sinh VQG Cúc Phương</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 2 Ngày 1 Đêm | 📍 <strong>Điểm đến:</strong> Cúc Phương, Ninh Bình</p>
+						<p class="tour-desc">Thăm Trung tâm Cứu hộ Linh trưởng, di tích Động Người Xưa, chiêm ngưỡng Cây Chò ngàn năm tuổi và ngắm mùa bướm rừng ngợp trời vào mùa xuân - hè.</p>
+						<div class="tour-footer">
+							<span class="tour-price">2.150.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="eco-card tour-card" data-region="bac">
+					<div class="tour-badge">Di Sản Văn Hóa & Thiên Nhiên</div>
+					<div class="tour-content">
+						<h3>🚣 Chèo Thuyền Thung Lũng Sinh Thái Tràng An</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 1 Ngày | 📍 <strong>Điểm đến:</strong> Tràng An, Ninh Bình</p>
+						<p class="tour-desc">Trải nghiệm ngồi thuyền truyền thống lướt qua hàng loạt hang động xuyên thủy, chiêm ngưỡng dãy núi vôi trập trùng bên làn nước trong ngần đáy.</p>
+						<div class="tour-footer">
+							<span class="tour-price">1.250.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="eco-card tour-card" data-region="bac">
+					<div class="tour-badge">Sương Mờ & Dã Quỳ</div>
+					<div class="tour-content">
+						<h3>🌸 Sắc Xanh Mây Núi VQG Ba Vì</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 1 Ngày | 📍 <strong>Điểm đến:</strong> VQG Ba Vì, Hà Nội</p>
+						<p class="tour-desc">Hít thở không khí trong lành ở độ cao trên 1.000m, tham quan Nhà kính Xương rồng, Nhà thờ cổ phủ rêu phong và dâng hương tại Đền Thượng linh thiêng.</p>
+						<div class="tour-footer">
+							<span class="tour-price">890.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="eco-card tour-card" data-region="bac">
+					<div class="tour-badge">Săn Mây & Ruộng Bậc Thang</div>
+					<div class="tour-content">
+						<h3>☁️ Chinh Phục Đỉnh Tây Bắc Đại Ngàn</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 3 Ngày 2 Đêm | 📍 <strong>Điểm đến:</strong> Tà Xùa / Mù Cang Chải</p>
+						<p class="tour-desc">Hành trình săn mây bồng bềnh trên sống lưng khủng long, chiêm ngưỡng những thửa ruộng bậc thang vàng óng ả tuyệt đẹp và tìm hiểu văn hóa đồng bào vùng cao.</p>
+						<div class="tour-footer">
+							<span class="tour-price">3.450.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="eco-card tour-card" data-region="bac">
+					<div class="tour-badge">Hồ Trên Mây</div>
+					<div class="tour-content">
+						<h3>🛶 Khám Phá Hệ Th Sinh Thái Hồ Ba Bể</h3>
+						<p class="tour-info">⏱️ <strong>Thời gian:</strong> 2 Ngày 1 Đêm | 📍 <strong>Điểm đến:</strong> VQG Ba Bể, Bắc Kạn</p>
+						<p class="tour-desc">Ngồi thuyền độc mộc lướt trên mặt hồ tự nhiên trên núi lớn nhất Việt Nam, khám phá động Puông kỳ vĩ và thưởng thức ẩm thực bản địa đậm đà hương vị núi rừng.</p>
+						<div class="tour-footer">
+							<span class="tour-price">2.250.000đ / khách</span>
+							<a href="contact.html" class="btn-tour">Đăng ký ngay</a>
+						</div>
+					</div>
+				</article>
+
+			</section>
+
+		</main>
+		<!-- Footer Đồng Bộ -->
+		<footer class="eco-footer">
+			<div class="footer-container">
+			<div class="footer-col">
+				<h3>🌿 EcoTravel</h3>
+				<p>Hành trình chữa lành và kết nối con người với thiên nhiên Việt Nam thông qua du lịch bền vững.</p>
+			</div>
+
+			<div class="footer-col">
+				<h4>Liên Hệ</h4>
+				<p>📍 65 Nguyễn Du, Sài Gòn, Hồ Chí Minh, Việt Nam</p>
+				<p>📞 Hotline: 0912 345 678</p>
+				<p>✉️ Email: contact@ecotravel.vn</p>
+			</div>
+			</div>
+			
+			<div class="footer-bottom">
+			<p>© 2026 EcoTravel. All rights reserved. Thiết kế du lịch sinh thái bền vững.</p>
+			</div>
+		</footer>
+	</body>
+</html>

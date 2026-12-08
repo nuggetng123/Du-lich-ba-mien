@@ -1,0 +1,580 @@
+/* Hero Banner của trang About */
+.about-hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  background: linear-gradient(135deg, rgba(46, 111, 64, 0.08) 0%, rgba(255, 255, 255, 0.6) 100%);
+}
+
+.about-hero h1 {
+  color: var(--color-primary-dark);
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+}
+
+/* Khối thống kê (Stats Grid) */
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.stat-card h3 {
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.stat-card p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* Grid Sứ mệnh & Tầm nhìn */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.about-grid .eco-card h2 {
+  color: var(--color-primary-dark);
+  margin-bottom: 1rem;
+}
+
+/* Khối Giá trị cốt lõi */
+.about-values {
+  padding: 3rem 2rem;
+  margin-bottom: 3rem;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-title h2 {
+  color: var(--color-primary-dark);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.value-item {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.value-item .icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.value-item h4 {
+  color: var(--color-primary);
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.value-item p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+
+
+
+/* Hero Banner nhỏ trên trang Tour */
+.tours-hero {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  margin-top: 2rem;
+  margin-bottom: 2.5rem;
+  background: linear-gradient(135deg, rgba(46, 111, 64, 0.08) 0%, rgba(255, 255, 255, 0.6) 100%);
+}
+
+.tours-hero h1 {
+  color: var(--color-primary-dark);
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  margin-bottom: 0.5rem;
+}
+
+.tours-hero p {
+  color: var(--color-text-muted);
+}
+
+/* Hiển thị dạng lưới linh hoạt */
+.tours-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+/* Thẻ Tour */
+.tour-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.tour-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Nhãn (Badge) phân loại tour */
+.tour-badge {
+  align-self: flex-start;
+  background-color: rgba(46, 111, 64, 0.1);
+  color: var(--color-primary-dark);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+}
+
+.tour-content h3 {
+  color: var(--color-primary-dark);
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.tour-info {
+  font-size: 14px;
+  color: var(--color-primary);
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.tour-desc {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+/* Phần giá cả và nút bấm ở chân thẻ */
+.tour-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--color-border);
+  padding-top: 1.25rem;
+  margin-top: auto;
+}
+
+.tour-price {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--color-primary-dark);
+}
+
+.btn-tour {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.btn-tour:hover {
+  background-color: var(--color-primary-dark);
+}
+
+/* Khung chứa tổng thể, tận dụng hoàn toàn hiệu ứng Glassmorphism của .eco-card */
+.about-section {
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Phần tiêu đề bên trong card */
+.about-section .section-header {
+  margin-bottom: 2rem;
+  text-align: left; /* Hoặc center tùy bạn chọn, để left sẽ hợp với danh sách ngang */
+}
+
+.about-section .section-header h2 {
+  color: var(--color-primary-dark, #1b4332);
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Danh sách các item bên trong card */
+.highlight-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Mỗi hàng điểm tham quan (Ảnh trái - Chữ phải) */
+.highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* Giới hạn kích thước ảnh chuẩn, không bị tràn khung */
+.highlight-img-box {
+  flex-shrink: 0;
+  width: 220px;
+  height: 160px;
+}
+
+.highlight-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Phần chữ mô tả bên phải */
+.highlight-content h3 {
+  color: var(--color-primary-dark, #1b4332);
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.highlight-content p {
+  color: var(--color-text-muted, #555);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Đường kẻ phân cách giữa các mục */
+.highlight-divider {
+  border: none;
+  border-top: 1px solid var(--color-border, #e0e0e0);
+  margin: 0;
+}
+
+/* Responsive cho điện thoại */
+@media (max-width: 768px) {
+  .highlight-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .highlight-img-box {
+    width: 100%;
+    height: 200px;
+  }
+}
+
+/* Thanh chứa các nút lọc */
+.tour-filter-bar {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+
+/* Nút bấm lọc */
+.filter-btn {
+  background-color: rgba(46, 111, 64, 0.08);
+  color: var(--color-primary-dark, #1b4332);
+  border: 1px solid rgba(46, 111, 64, 0.2);
+  padding: 0.6rem 1.4rem;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.filter-btn:hover {
+  background-color: var(--color-primary, #2e6f40);
+  color: #ffffff;
+}
+
+/* Trạng thái nút đang được chọn (Active) */
+.filter-btn.active {
+  background-color: var(--color-primary, #2e6f40);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(46, 111, 64, 0.25);
+}
+
+/* Hiệu ứng mượt mà khi ẩn/hiện card tour */
+.tour-card {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.tour-card.hidden {
+  display: none !important;
+}
+
+/* Khung chứa tổng thể 2 cột */
+.contact-layout-container {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr; /* Cột trái nhỏ hơn một chút, cột phải form rộng hơn */
+  gap: 2rem;
+  align-items: start;
+  margin: 2rem 0 4rem 0;
+}
+
+/* Tùy chỉnh khối bên trái (Thông tin liên hệ & Map) */
+.contact-info-side {
+  padding: 2.5rem;
+  height: 100%;
+}
+
+.contact-info-side h2 {
+  color: var(--color-primary-dark, #1b4332);
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.contact-intro {
+  color: var(--color-text-muted, #555);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+/* Danh sách chi tiết thông tin */
+.contact-details-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.contact-details-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.contact-details-list .icon {
+  font-size: 1.25rem;
+  background-color: rgba(46, 111, 64, 0.1);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.contact-details-list strong {
+  display: block;
+  color: var(--color-primary-dark, #1b4332);
+  font-size: 0.9rem;
+  margin-bottom: 0.15rem;
+}
+
+.contact-details-list p, 
+.contact-details-list a {
+  color: var(--color-text-muted, #555);
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.contact-details-list a:hover {
+  color: var(--color-primary, #2e6f40);
+  text-decoration: underline;
+}
+
+/* Khung chứa Google Maps Iframe */
+.map-box {
+  margin-top: 1.5rem;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Tùy chỉnh khối bên phải (Form) để đồng bộ */
+.contact-form-side {
+  padding: 2.5rem;
+}
+
+.form-header-center {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.form-header-center h2 {
+  color: var(--color-primary-dark, #1b4332);
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+}
+
+.form-header-center p {
+  color: var(--color-text-muted, #555);
+  font-size: 0.9rem;
+}
+
+.form-icon-leaf {
+  font-size: 1.5rem;
+}
+
+/* Responsive cho màn hình máy tính bảng và điện thoại (<= 900px) */
+@media (max-width: 900px) {
+  .contact-layout-container {
+    grid-template-columns: 1fr; /* Chuyển thành xếp dọc 1 cột */
+  }
+}
+
+/* ==========================================
+   TRANG TRÍ MỤC KINH NGHIỆM ĐẶT TOUR
+   ========================================== */
+.booking-tips-section {
+  margin: 4rem auto;
+}
+
+.section-header-center {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-header-center h2 {
+  color: var(--color-primary-dark, #1b4332);
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-header-center p {
+  color: var(--color-text-muted, #555);
+  font-size: 1rem;
+}
+
+/* Lưới 3 cột trên máy tính, tự co giãn trên tablet/mobile */
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Thẻ từng bước */
+.tip-card {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tip-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Phần đầu thẻ chứa số thứ tự và tiêu đề */
+.tip-header {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid rgba(46, 111, 64, 0.12);
+}
+
+/* Huy hiệu số bước 01 - 06 */
+.tip-step {
+  background-color: var(--color-primary, #2e6f40);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tip-header h3 {
+  color: var(--color-primary-dark, #1b4332);
+  font-size: 1.15rem;
+  margin: 0;
+  line-height: 1.3;
+}
+
+/* Danh sách ý nhỏ với icon dấu tích xanh thay cho dấu chấm tròn */
+.tip-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tip-list li {
+  position: relative;
+  padding-left: 1.4rem;
+  margin-bottom: 0.65rem;
+  color: var(--color-text-muted, #4a5568);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.tip-list li:last-child {
+  margin-bottom: 0;
+}
+
+.tip-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--color-primary, #2e6f40);
+  font-weight: bold;
+}
+
+/* Khung Lưu Ý (Callout Box) ở cuối */
+.eco-callout-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: rgba(46, 111, 64, 0.08);
+  border-left: 4px solid var(--color-primary, #2e6f40);
+  padding: 1.25rem 1.5rem;
+  border-radius: 0 12px 12px 0;
+}
+
+.callout-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.callout-content strong {
+  display: block;
+  color: var(--color-primary-dark, #1b4332);
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.callout-content p {
+  color: var(--color-text-muted, #4a5568);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}

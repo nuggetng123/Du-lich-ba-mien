@@ -1,0 +1,1032 @@
+<!--Update log
+v0.1:
+- định dạng lại phong cách trang
+- thêm nd Rừng Cúc Phương
+- thêm và test cách trình bày ảnh
+
+v0.1.1:
+- Thêm iframe ở Rừng quốc gia Cúc Phương, video ở Phong Nha Kẻ Bàng, audio ở Nam Cát Tiên
+
+v0.1.2:
+- Thêm styles.css, nhúng thư viện font từ google
+- Đổi tên file html thành "index"
+
+v0.2:
+đã thêm vào:
+- navigation bar
+- table of content
+- thêm trang bán tour, thông tin, đăng ký vé
+- thêm nhiều style và định dạng
+- thêm script.js để thực hiện vài tính năng nâng cao bằng java script
+	+ đã tạo hiệu ứng cho navigation bar
+
+v0.3:
+- dọn dẹp và sắp xếp lại các file, tạo folder để dễ quản lý
+- thêm trang đăng ký tư vấn, thêm googlesheet hoạt động được để nhận dữ liệu từ form
+
+v1.0:
+- dọn dẹp và sắp xếp lại các file, tạo folder để dễ quản lý
+- thêm nội dung
+- thêm logo
+
+v1.0.1:
+- dọn dẹp và sắp xếp lại các file để dễ quản lý
+- thêm phần nhập email cho form đăng ký
+- xóa logo ở navbar do bị lỗi
+
+v1.1:
+- dọn dẹp và sắp xếp lại các file để dễ quản lý
+- thêm nhiều nội dung và hình ảnh
+- thêm logo và fix bug của ver 0.3
+- thêm nhiều tour và bộ lọc tour
+
+v1.2:
+- sửa lại và bổ sung thêm thông tin cho ảnh
+- thêm nhiều điểm du lịch + ảnh
+
+v1.3:
+- fix lỗi chèn iframe từ phiên bản trước
+- thêm nhiều tour
+- bố trí lại trang contact
+- thêm địa chỉ văn phòng (fake)
+- thiết kế lại phần "kinh nghiệm"
+-->
+<!DOCTYPE html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8">
+		<title>Giới thiệu về du lịch sinh thái</title>
+		<link rel="stylesheet" href="css/var.css">
+		<script type="module" src="js/main.js" defer></script>
+	</head>
+	<body>
+		<!-- Thanh điều hướng -->
+		<header class="navbar">
+			<a href="index.html" class="logo">
+				<img src="assets/logo.png" alt="EcoTravel Logo">
+				<span>EcoTravel</span>
+			</a>
+			<ul class="nav-links">
+				<li><a href="index.html">Trang chủ</a></li>
+				<li><a href="about.html">Giới thiệu</a></li>
+				<li><a href="tours.html">Danh sách Tour</a></li>
+				<li><a href="contact.html">Liên hệ</a></li>
+			</ul>
+		</header>
+		<!-- Khung mục lục -->
+		<div class="table-of-contents eco-card">
+			<div class="toc-title">
+				<h3>Mục Lục Bài Viết</h3>
+			</div>
+			<nav class="toc-list">
+				<ol type="1">
+					<li><a href="#gioi-thieu">Du lịch sinh thái là gì?</a></li>
+					<li>
+						<a href="#diem-den">Các điểm đến nổi bật</a>
+						<ul>
+							<li><a href="#mien-bac">Miền Bắc</a></li>
+							<li><a href="#mien-trung">Miền Trung</a></li>
+							<li><a href="#mien-nam">Miền Nam</a></li>
+						</ul>
+					</li>
+					<li><a href="#kinh-nghiem">Kinh nghiệm đi du lịch sinh thái</a></li>
+				</ol>
+			</nav>
+		</div>
+		<!-- NỘI DUNG -->
+		<main class="container">
+			<div>
+				<h1 id="gioi-thieu">1. DU LỊCH SINH THÁI LÀ GÌ?</h1>
+				<p><strong>Du lịch sinh thái (ecotourism)</strong> là loại hình du lịch dựa vào thiên nhiên, gắn liền với việc khám phá các hệ sinh thái tự nhiên, đồng thời kết hợp bảo vệ môi trường, bảo tồn đa dạng sinh học và gìn giữ các giá trị văn hóa bản địa.</p>
+				<p>Đây là hình thức du lịch hướng đến sự hài hòa giữa hoạt động tham quan, trải nghiệm của du khách và việc bảo vệ tài nguyên thiên nhiên.</p>
+				<iframe width="560" height="315" src="https://www.youtube.com/embed/2rjmdpxe4pg?si=U_GmXfWm_4_ON0eC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+				<p>Các đặc điểm chính:</p>
+				<ul>
+					<li>Dựa vào thiên nhiên và văn hóa: Khám phá các khu vực hoang sơ, rừng nguyên sinh, hồ, thác nước kết hợp tìm hiểu bản sắc văn hóa của người dân bản địa.</li>
+					<li>Có trách nhiệm với môi trường: Giảm thiểu rác thải, không làm tổn hại đến hệ động thực vật và địa hình tự nhiên.</li>
+					<li>Gắn kết cộng đồng: Tạo sinh kế, việc làm và cải thiện đời sống cho người dân địa phương thông qua việc họ trực tiếp tham gia cung cấp dịch vụ.</li>
+					<li>Mang tính giáo dục: Nâng cao nhận thức của du khách và cộng đồng về tầm quan trọng của việc bảo tồn thiên nhiên.</li>
+				</ul>
+				<p>Các loại hình phổ biến:</p>
+				<ul>
+					<li>Du lịch sinh thái rừng, núi, hồ: Tham quan vườn quốc gia, leo núi, cắm trại (ví dụ: Vườn quốc gia Cúc Phương, Phong Nha Kẻ Bàng, Rừng tràm Trà Sư).</li>
+					<li>lịch cộng đồng (Ecotourism & Community-based): Sống cùng người dân địa phương, thưởng thức ẩm thực bản xứ và trải nghiệm văn hóa truyền thống.</li>
+					<li>Du lịch kết hợp nông nghiệp/nghỉ dưỡng sinh thái: Trải nghiệm làm nông dân, thư giãn tại các khu vực nương tựa vào thiên nhiên.</li>
+				</ul>
+			</div>
+
+			<div>
+				<h1 id="diem-den">2. CÁC ĐIỂM ĐẾN NỔI BẬT</h1>
+				<div>
+					<h2 id="mien-bac">Miền Bắc</h2>
+					<div class="eco-card">
+						<h3>Rừng Quốc gia Cúc Phương</h3>
+						<img src="assets/cucphuong_tutrencao.jpg" alt="Rừng Cúc Phương từ trên cao">
+						<p>Vườn quốc gia Cúc Phương là một trong những khu bảo tồn thiên nhiên nổi tiếng nhất Việt Nam, được biết đến với hệ sinh thái rừng mưa nhiệt đới phong phú, những cây cổ thụ hàng trăm đến hàng nghìn năm tuổi và sự đa dạng của các loài động, thực vật hoang dã.</p>
+						<p>Đây không chỉ là địa điểm du lịch sinh thái hấp dẫn mà còn có vai trò đặc biệt quan trọng trong công tác bảo tồn thiên nhiên, nghiên cứu khoa học và giáo dục môi trường.</p>
+						<p><strong>1. Vị trí địa lý và lịch sử hình thành</strong></p>
+						<img src="assets/cucphuong_cong.jpg" alt="Cổng rừng Quốc gia Cúc Phương">
+						<ul>
+							<li><strong>Vị trí:</strong> Vườn quốc gia nằm trên địa bàn ba tỉnh Ninh Bình, Phú Thọ và Thanh Hóa theo địa giới hành chính hiện nay.</li>
+							<li><strong>Thời gian thành lập:</strong> Ngày 7/7/1962, theo Quyết định số 72-TTg của Thủ tướng Chính phủ.</li>
+							<li><strong>Diện tích:</strong> Khoảng 22.408 ha.</li>
+							<li><strong>Khoảng cách:</strong> Cách Hà Nội khoảng 120 km về phía Nam.</li>
+						</ul>
+						<p>Cúc Phương là vườn quốc gia đầu tiên của Việt Nam, đánh dấu bước phát triển quan trọng trong công tác bảo vệ tài nguyên rừng và đa dạng sinh học ở nước ta.</p>
+						<p><strong>2. Đặc điểm thiên nhiên và hệ sinh thái</strong></p>
+						<p>Cúc Phương có đặc trưng là hệ sinh thái rừng mưa nhiệt đới thường xanh, với những cánh rừng rậm rạp, nhiều tầng tán cây và thảm thực vật phát triển phong phú.</p>
+						<p>Một số đặc điểm nổi bật:</p>
+						<ul>
+							<li><strong>Địa hình:</strong> Chủ yếu là núi đá vôi, thung lũng và các hang động tự nhiên được hình thành qua quá trình kiến tạo địa chất lâu dài.</li>
+							<li><strong>Thực vật:</strong> Có khoảng 2.234 loài thực vật bậc cao và rêu, trong đó có nhiều loài cây thuốc và thực vật quý hiếm.</li>
+							<li><strong>Động vật:</strong> Có nhiều loài thú, chim, bò sát, lưỡng cư và côn trùng. Một số loài nằm trong danh sách cần được ưu tiên bảo tồn.</li>
+						</ul>
+						<p>Sự đa dạng của các loài sinh vật đã tạo nên một hệ sinh thái có giá trị khoa học và bảo tồn rất lớn.</p>
+						<p><strong>3. Những điểm tham quan nổi bật</strong></p>
+						<p>Cúc Phương có nhiều địa điểm mang giá trị thiên nhiên, lịch sử và giáo dục sinh thái.</p>
+						<div class="highlight-list">
+							
+							<!-- Item 1 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/cucphuong_caycho.jpg" alt="Cây Chò ngàn năm">
+								</div>
+								<div class="highlight-content">
+									<h3>Cây Chò ngàn năm</h3>
+									<p>Đây là một trong những biểu tượng của Cúc Phương. Cây cổ thụ có thân rất lớn, tán cây rộng và bộ rễ đồ sộ, thể hiện sức sống lâu đời của hệ sinh thái rừng nhiệt đới.</p>
+								</div>
+							</div>
+
+							<hr class="highlight-divider">
+
+							<!-- Item 2 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/cucphuong_dongnguoixua.webp" alt="Động Người Xưa">
+								</div>
+								<div class="highlight-content">
+									<h3>Động Người Xưa</h3>
+									<p>Là di tích khảo cổ quan trọng, nơi tìm thấy dấu tích cư trú của người tiền sử có niên đại khoảng 7.500-12.000 năm. Địa điểm này giúp tìm hiểu về lịch sử sinh sống của con người thời cổ đại.</p>
+								</div>
+							</div>
+
+							<hr class="highlight-divider">
+
+							<!-- Item 3 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/cucphuong_trungtamcuuholinhtruong.jpg" alt="Voọc Mông Trắng">
+								</div>
+								<div class="highlight-content">
+									<h3>Trung tâm cứu hộ linh trưởng nguy cấp</h3>
+									<p>Được xây dựng từ năm 1994, trung tâm thực hiện nhiệm vụ cứu hộ, chăm sóc, nghiên cứu và phục hồi các loài linh trưởng quý hiếm, đặc biệt là những loài có nguy cơ tuyệt chủng.</p>
+								</div>
+							</div>
+
+							<hr class="highlight-divider">
+
+							<!-- Item 4 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/cucphuong_muabuom.webp" alt="Mùa bướm tại Cúc Phương">
+								</div>
+								<div class="highlight-content">
+									<h3>Mùa bướm Cúc Phương</h3>
+									<p>Vào khoảng tháng 4-5, khi điều kiện thời tiết thuận lợi, hàng nghìn con bướm xuất hiện trên các tuyến đường trong rừng, tạo nên khung cảnh thiên nhiên đặc sắc.</p>
+								</div>
+							</div>
+							
+						</div>
+						<p><strong>4. Các hoạt động du lịch và trải nghiệm</strong></p>
+						<p>Du khách đến Cúc Phương có thể tham gia nhiều hoạt động gắn liền với thiên nhiên:</p>
+						<ul>
+							<li><strong>Trekking:</strong> Đi bộ khám phá những tuyến đường xuyên rừng, quan sát thảm thực vật và cây cổ thụ.</li>
+							<li><strong>Đạp xe:</strong> Trải nghiệm không gian rừng xanh và không khí trong lành.</li>
+							<li><strong>Quan sát động vật:</strong> Tìm hiểu các loài chim, côn trùng và động vật hoang dã.</li>
+							<li><strong>Du lịch giáo dục:</strong> Tham quan các trung tâm bảo tồn, tìm hiểu về đa dạng sinh học và công tác bảo vệ môi trường.</li>
+							<li><strong>Khám phá văn hóa:</strong> Tìm hiểu đời sống và những nét văn hóa truyền thống của cộng đồng người Mường tại khu vực Cúc Phương.</li>
+						</ul>
+					</div>
+					
+					<div class="eco-card">
+						<h3>Khu du lịch sinh thái Tràng An</h3>
+						<img src="assets/trangan_thiennhien.jpg" alt="Khung cảnh tại Khu du lịch sinh thái Tràng An">
+						<p>Khu du lịch sinh thái Tràng An là một trong những điểm du lịch sinh thái nổi tiếng nhất Việt Nam, được biết đến với cảnh quan núi đá vôi hùng vĩ, hệ thống hang động tự nhiên kỳ bí, những dòng sông uốn lượn và các công trình kiến trúc tâm linh cổ kính.</p>
+						<p>Nơi đây được ví như "Vịnh Hạ Long trên cạn" bởi vẻ đẹp độc đáo của những dãy núi đá vôi nhô lên giữa mặt nước xanh biếc.</p>
+						<p>Đặc biệt, Tràng An nằm trong Quần thể danh thắng Tràng An - Di sản Văn hóa và Thiên nhiên thế giới được UNESCO công nhận năm 2014. Đây là di sản hỗn hợp đầu tiên của Việt Nam, thể hiện sự kết hợp hài hòa giữa giá trị thiên nhiên, địa chất, lịch sử và văn hóa.</p>
+						<p><strong>1. Vị trí địa lý và lịch sử hình thành</strong></p>
+						<img src="assets/trangan_tutrencao.jpg" alt="Khu du lịch sinh thái Tràng An từ trên cao">
+						<ul>
+							<li><strong>Vị trí:</strong> Thuộc tỉnh Ninh Bình, miền Bắc Việt Nam, gần khu vực phía Nam đồng bằng sông Hồng.</li>
+							<li><strong>Diện tích khu du lịch sinh thái:</strong> Khoảng 2.000 ha.</li>
+							<li><strong>Diện tích Quần thể danh thắng Tràng An:</strong> 6.226 ha vùng lõi và 6.026 ha vùng đệm.</li>
+							<li><strong>Đặc điểm địa hình:</strong> Chủ yếu là núi đá vôi, thung lũng ngập nước, sông ngòi và hệ thống hang động xuyên núi.</li>
+						</ul>
+						<p>Tràng An có lịch sử hình thành địa chất hàng triệu năm. Quá trình kiến tạo và bào mòn của nước đã tạo nên những dãy núi đá vôi, thung lũng kín và hệ thống hang động liên kết với nhau bằng các dòng nước ngầm.</p>
+						<p>Bên cạnh giá trị thiên nhiên, khu vực này còn gắn liền với lịch sử của kinh đô Hoa Lư - kinh đô đầu tiên của nhà nước phong kiến tập quyền Việt Nam dưới các triều đại Đinh và Tiền Lê.</p>
+						<p>Những dấu tích khảo cổ trong các hang động cho thấy con người đã sinh sống tại khu vực này liên tục trong hơn 30.000 năm.</p>
+						<p><strong>2. Đặc điểm thiên nhiên và hệ sinh thái</strong></p>
+						<p>Tràng An sở hữu hệ sinh thái núi đá vôi ngập nước đặc trưng, tạo nên sự kết hợp giữa rừng trên núi đá vôi, hệ sinh thái thủy sinh và các vùng đất ngập nước.</p>
+						<p>Một số đặc điểm nổi bật:</p>
+						<p><strong>Địa hình:</strong></p>
+						<ul>
+							<li>Những dãy núi đá vôi có độ cao lên đến khoảng 200 m.</li>
+							<li>Các thung lũng kín được bao quanh bởi núi đá và những vách núi dựng đứng.</li>
+							<li>Hệ thống hang động xuyên núi kết nối với các dòng sông và hồ nước tự nhiên.</li>
+						</ul>
+						<p><strong>Thảm thực vật:</strong></p>
+						<p>Khu vực có thảm rừng nhiệt đới phát triển trên núi đá vôi, với nhiều loại cây gỗ, cây bụi, dây leo và các loài thực vật thích nghi với điều kiện đất đá, độ ẩm khác nhau.</p>
+						<p><strong>Hệ động vật:</strong></p>
+						<p>Tràng An là môi trường sống của nhiều loài động vật như:</p>
+						<ul>
+							<li>Các loài chim rừng và chim nước.</li>
+							<li>Khỉ, sóc và một số loài thú nhỏ.</li>
+							<li>Các loài bò sát, lưỡng cư và cá nước ngọt.</li>
+							<li>Nhiều loài côn trùng và sinh vật thủy sinh.</li>
+						</ul>
+						<p>Sự đa dạng của các dạng địa hình và môi trường sống góp phần tạo nên giá trị sinh thái quan trọng của khu vực.</p>
+						<p><strong>3. Những điểm tham quan nổi bật</strong></p>
+						<p>Tràng An có nhiều hang động, đền, phủ và công trình tâm linh nằm giữa khung cảnh thiên nhiên đặc sắc.</p>
+						<div class="highlight-list">
+							
+							<!-- Item 1 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/trangan_hangsanghangtoi.jpg" alt="Hang Sáng - Hang Tối">
+								</div>
+								<div class="highlight-content">
+									<h3>Hang Sáng - Hang Tối</h3>
+									<p>Là những hang động tự nhiên nằm trên các tuyến đường thủy tham quan. Du khách có thể ngồi thuyền đi xuyên qua lòng núi, chiêm ngưỡng những khối thạch nhũ và vẻ đẹp huyền bí của hang động.</p>
+								</div>
+							</div>
+
+							<hr class="highlight-divider">
+
+							<!-- Item 2 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/trangan_dentrinh.jpg" alt="Đền Trình">
+								</div>
+								<div class="highlight-content">
+									<h3>Đền Trình</h3>
+									<p>Là một địa điểm tâm linh quan trọng tại Tràng An, gắn với truyền thuyết về các vị công thần triều Đinh. Đền nằm giữa cảnh quan núi đá vôi và cây xanh, tạo nên không gian cổ kính, thanh bình.</p>
+								</div>
+							</div>
+
+							<hr class="highlight-divider">
+
+							<!-- Item 3 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/trangan_dentran.jpg" alt="Đền Trần">
+								</div>
+								<div class="highlight-content">
+									<h3>Đền Trần</h3>
+									<p>Là công trình kiến trúc tâm linh có giá trị lịch sử và văn hóa. Đền thờ Quý Minh Đại Vương, một vị thần được thờ phụng trong tín ngưỡng dân gian Việt Nam. Du khách thường phải leo các bậc đá để lên tham quan và dâng hương.</p>
+								</div>
+							</div>
+
+							<hr class="highlight-divider">
+
+							<!-- Item 4 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/trangan_phukhong.jpg" alt="Phủ Khống">
+								</div>
+								<div class="highlight-content">
+									<h3>Phủ Khống</h3>
+									<p>Nằm trong một thung lũng nhỏ giữa những dãy núi đá vôi, phủ gắn với những câu chuyện lịch sử về các vị công thần nhà Đinh. Đây là điểm dừng chân mang đậm giá trị văn hóa và tâm linh.</p>
+								</div>
+							</div>
+							
+						</div>
+						<p><strong>4. Các hoạt động du lịch và trải nghiệm</strong></p>
+						<p>Một trong những trải nghiệm đặc trưng nhất tại Tràng An là ngồi thuyền tham quan các dòng sông và hang động xuyên núi.</p>
+						<p>Du khách có thể tham gia nhiều hoạt động:</p>
+						<ul>
+							<li><strong>Du lịch đường thủy:</strong> Ngồi thuyền chèo tay do người dân địa phương điều khiển, khám phá các hang động, thung lũng và đền cổ.</li>
+							<li><strong>Khám phá hang động:</strong> Quan sát những khối thạch nhũ, măng đá và cấu trúc địa chất được hình thành qua hàng triệu năm.</li>
+							<li><strong>Tham quan công trình tâm linh:</strong> Ghé thăm các ngôi đền, phủ và địa điểm gắn với lịch sử dân tộc.</li>
+							<li><strong>Leo núi và đi bộ:</strong> Khám phá những tuyến đường bộ, ngắm cảnh núi đá vôi từ các vị trí cao.</li>
+							<li><strong>Du lịch trải nghiệm:</strong> Tìm hiểu văn hóa, lịch sử và đời sống của người dân địa phương.</li>
+						</ul>
+						<p>Hiện nay, khu du lịch sinh thái Tràng An có bốn tuyến tham quan đường thủy chính, gồm tuyến 1, tuyến 2, tuyến 3 và tuyến Phượng Hoàng. Mỗi tuyến có những điểm dừng chân, hang động và công trình tâm linh khác nhau.</p>
+					</div>
+
+
+					<div class="eco-card">
+						<h3>Vườn quốc gia Ba Vì</h3>
+						<img src="assets/bavi_dinhnui.jpg" alt="Vườn quốc gia Ba Vì nhìn từ xa">
+						<p>Vườn quốc gia Ba Vì là một trong những khu bảo tồn thiên nhiên nổi tiếng ở miền Bắc Việt Nam, được biết đến với những cánh rừng nhiệt đới và cận nhiệt đới xanh mát, địa hình núi cao hùng vĩ, khí hậu trong lành và hệ động, thực vật phong phú.</p>
+						<p>Bên cạnh giá trị sinh thái đặc sắc, Ba Vì còn mang ý nghĩa văn hóa và lịch sử lâu đời, gắn liền với truyền thuyết Sơn Tinh - Thủy Tinh, tín ngưỡng thờ Đức Thánh Tản Viên và các dấu ấn kiến trúc cổ thời Pháp thuộc.</p>
+						<p><strong>1. Vị trí địa lý và lịch sử hình thành</strong></p>
+						<img src="assets/bavi_trendinhnui.jpg" alt="Khung cảnh nhìn từ trên núi">
+						<ul>
+							<li><strong>Vị trí:</strong> Nằm cách trung tâm Hà Nội khoảng 60 km về phía Tây, thuộc địa giới hành chính của thành phố Hà Nội và tỉnh Phú Thọ.</li>
+							<li><strong>Thời gian thành lập:</strong> Ngày 16/1/1991, theo Quyết định số 17/CT của Chủ tịch Hội đồng Bộ trưởng.</li>
+							<li><strong>Diện tích:</strong> Khoảng 9.702,41 ha diện tích rừng và đất lâm nghiệp bảo tồn.</li>
+							<li><strong>Các đỉnh núi chính:</strong> Đỉnh Vua (1.296 m), Đỉnh Tản Viên (1.227 m) và Đỉnh Ngọc Hoa (1.131 m).</li>
+						</ul>
+						<p>Với dãy núi cao nhô lên giữa vùng đồng bằng, Ba Vì đóng vai trò quan trọng trong việc điều hòa khí hậu, bảo vệ nguồn nước và cân bằng môi trường sinh thái cho khu vực phía Tây Hà Nội.</p>
+						<p><strong>2. Đặc điểm thiên nhiên và hệ sinh thái</strong></p>
+						<p>Vườn quốc gia Ba Vì sở hữu hệ sinh thái rừng nhiệt đới và cận nhiệt đới với sự phân hóa thảm thực vật rõ rệt theo độ cao địa hình và khí hậu.</p>
+						<p>Một số đặc điểm nổi bật:</p>
+						<ul>
+							<li><strong>Địa hình:</strong> Núi cao hùng vĩ, thung lũng, suối tự nhiên và các thác nước hoang sơ.</li>
+							<li><strong>Thực vật:</strong> Ghi nhận khoảng 2.181 loài thực vật bậc cao có mạch, tiêu biểu với các loài cây quý như Bách xanh, Thông tre, Sến mật cùng khoảng 896 loài cây thuốc.</li>
+							<li><strong>Động vật:</strong> Ghi nhận khoảng 341 loài động vật có xương sống (gồm 54 loài thú, 193 loài chim, 68 loài bò sát, 26 loài lưỡng cư). Tiêu biểu như Cầy gấm, Sơn dương, Gà lôi trắng, Cu li và các loài đặc hữu như thằn lằn tai Ba Vì, ếch vạch.</li>
+						</ul>
+						<p><strong>3. Những điểm tham quan nổi bật</strong></p>
+						<p>Ba Vì sở hữu nhiều địa điểm du lịch kết hợp hài hòa giữa cảnh quan thiên nhiên tươi đẹp và các giá trị tâm linh, lịch sử.</p>
+						<div class="highlight-list">
+							<!-- Item 1 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/bavi_denthuong.jpg" alt="Đền Thượng">
+								</div>
+								<div class="highlight-content">
+									<h3>Đền Thượng</h3>
+									<p>Nằm trên đỉnh Tản Viên, là nơi thờ Đức Thánh Tản Viên Sơn Thánh - vị thần đứng đầu Tứ bất tử trong tín ngưỡng dân gian Việt Nam, gắn với truyền thuyết Sơn Tinh - Thủy Tinh.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 2 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/bavi_denthoHCM.jpg" alt="Đền thờ Chủ tịch Hồ Chí Minh">
+								</div>
+								<div class="highlight-content">
+									<h3>Đền thờ Chủ tịch Hồ Chí Minh</h3>
+									<p>Tọa lạc trên Đỉnh Vua ở độ cao 1.296 m. Để lên thăm đền, du khách trải qua hành trình đi bộ leo hơn 1.300 bậc đá xuyên qua những cánh rừng nguyên sinh xanh mát.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 3 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/bavi_nhathoco.jpg" alt="Nhà thờ cổ Ba Vì">
+								</div>
+								<div class="highlight-content">
+									<h3>Nhà thờ cổ Ba Vì</h3>
+									<p>Phế tích kiến trúc mang phong cách Pháp ẩn mình giữa rừng cây rậm rạp, với những mảng tường đá phủ đầy rêu phong cổ kính, huyền bí.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 4 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/bavi_nhakinhxuongrong.jpg" alt="Nhà kính xương rồng">
+								</div>
+								<div class="highlight-content">
+									<h3>Nhà kính xương rồng & Mùa hoa dã quỳ</h3>
+									<p>Nhà kính độc đáo sưu tầm hàng trăm loài xương rồng đa dạng, cùng các cung đường nhuộm sắc hoa dã quỳ nở vàng rực rỡ vào khoảng cuối tháng 10 đến tháng 11 hàng năm.</p>
+								</div>
+							</div>
+						</div>
+						<p><strong>4. Các hoạt động du lịch và trải nghiệm</strong></p>
+						<p>Du khách đến Ba Vì có thể trải nghiệm nhiều hoạt động du lịch sinh thái và văn hóa đa dạng:</p>
+						<ul>
+							<li><strong>Trekking xuyên rừng:</strong> Đi bộ chinh phục các tuyến đường mòn, tìm hiểu hệ sinh thái và ngắm thảm thực vật phong phú.</li>
+							<li><strong>Du lịch tâm linh:</strong> Hành hương lên Đền Thượng, Đền Trung và Đền thờ Chủ tịch Hồ Chí Minh trên các đỉnh núi cao.</li>
+							<li><strong>Khám phá cảnh quan & Săn mây:</strong> Thưởng ngoạn toàn cảnh vùng đồi núi, đồng bằng từ đỉnh Vua, đỉnh Tản Viên và ngắm nhìn biển mây bồng bềnh.</li>
+							<li><strong>Cắm trại & Nghỉ dưỡng:</strong> Tận hưởng không khí trong lành tại khu vực rừng thông và các điểm sinh thái lân cận.</li>
+							<li><strong>Chụp ảnh thiên nhiên:</strong> Ghi lại những khoảnh khắc tuyệt đẹp của nhà thờ cổ rêu phong, rừng thông thơ mộng và mùa hoa dã quỳ.</li>
+							<li><strong>Giáo dục môi trường:</strong> Tìm hiểu về công tác bảo tồn đa dạng sinh học, cây dược liệu và tài nguyên rừng.</li>
+						</ul>
+					</div>
+
+				</div>
+
+				<div>
+					<h2 id="mien-trung">Miền Trung</h2>
+					<div class="eco-card">
+						<h3>Vườn Quốc gia Phong Nha - Kẻ Bàng</h3>
+						<img src="assets/phongnha_mienghangsondoong.jpg" alt="Miệng hang của Sơn Đòong">
+						<p>Vườn quốc gia Phong Nha - Kẻ Bàng là một trong những khu bảo tồn thiên nhiên có giá trị nổi bật nhất Việt Nam và thế giới. Nơi đây nổi tiếng với hệ thống núi đá vôi hàng trăm triệu năm tuổi, những hang động kỳ vĩ, các dòng sông ngầm cùng hệ sinh thái rừng nhiệt đới vô cùng phong phú.</p>
+						<p>Không chỉ là điểm đến du lịch sinh thái hấp dẫn, Phong Nha - Kẻ Bàng còn là địa điểm có giá trị đặc biệt về địa chất, khảo cổ học, nghiên cứu khoa học và bảo tồn đa dạng sinh học.</p>
+						<p><strong>1. Vị trí địa lý và lịch sử hình thành</strong></p>
+						<img src="assets/phongnha_tutrencao.jpg" alt="Vườn Quốc gia Phong Nha - Kẻ Bàng từ trên cao">
+						<ul>
+							<li><strong>Vị trí:</strong> Thuộc tỉnh Quảng Trị, miền Trung Việt Nam. Trước năm 2025, khu vực này thuộc tỉnh Quảng Bình.</li>
+							<li><strong>Thời gian thành lập:</strong> Ngày 12/12/2001, theo Quyết định số 189/TTg của Thủ tướng Chính phủ.</li>
+							<li><strong>Diện tích:</strong> 123.326 ha theo ranh giới được điều chỉnh năm 2013.</li>
+							<li><strong>Đặc điểm địa hình:</strong> Chủ yếu là núi đá vôi, rừng nhiệt đới, thung lũng, sông suối và hệ thống hang động ngầm.</li>
+						</ul>
+						<p>Phong Nha - Kẻ Bàng có lịch sử phát triển địa chất kéo dài hơn 450 triệu năm, được xem là một trong những khu vực địa chất đá vôi cổ và có giá trị nổi bật tại châu Á.</p>
+						<p>Đặc biệt, nơi đây đã được UNESCO công nhận là Di sản thiên nhiên thế giới vào năm 2003 và tiếp tục được ghi danh lần thứ hai vào năm 2015.</p>
+						<p><strong>2. Đặc điểm thiên nhiên và hệ sinh thái</strong></p>
+						<p>Phong Nha - Kẻ Bàng sở hữu hệ sinh thái rừng nhiệt đới trên núi đá vôi đặc trưng, kết hợp với địa hình karst vô cùng độc đáo.</p>
+						<p>Một số đặc điểm nổi bật:</p>
+						<ul>
+							<li><strong>Địa hình:</strong> Các dãy núi đá vôi, vách đá dựng đứng, thung lũng và hệ thống sông ngầm tạo nên cảnh quan thiên nhiên hùng vĩ.</li>
+							<li><strong>Thực vật:</strong> Ghi nhận gần 3.000 loài thực vật bậc cao có mạch, trong đó có nhiều loài quý hiếm và đặc hữu.</li>
+							<li><strong>Động vật:</strong> Có hàng nghìn loài động vật, bao gồm nhiều loài thú, chim, bò sát, lưỡng cư và côn trùng.</li>
+						</ul>
+						<p>Đặc biệt, khu vực có nhiều loài sinh vật đặc hữu, góp phần tạo nên giá trị đa dạng sinh học mang tầm quốc tế.</p>
+						<p><strong>3. Hệ thống hang động nổi bật</strong></p>
+						<p>Đây chính là yếu tố làm nên danh tiếng của Phong Nha - Kẻ Bàng. Theo số liệu của Ban Quản lý Vườn quốc gia, các cuộc khảo sát đã ghi nhận 472 hang động với tổng chiều dài hơn 259 km.</p>
+						<div class="highlight-list">
+							
+							<!-- Item 1 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/phongnha_hangsondoong.jpg" alt="Bên trong hang Sơn Đoòng">
+								</div>
+								<div class="highlight-content">
+									<h3>Hang Sơn Đoòng</h3>
+									<p>Được biết đến là hang động tự nhiên lớn nhất thế giới về thể tích. Bên trong hang có những khối thạch nhũ khổng lồ, dòng sông ngầm và cả hệ sinh thái rừng riêng biệt.</p>
+								</div>
+							</div>
+
+							<hr class="highlight-divider">
+
+							<!-- Item 2 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/phongnha_dongphongnha.jpg" alt="Bên trong động Phong Nha">
+								</div>
+								<div class="highlight-content">
+									<h3>Động Phong Nha</h3>
+									<p>Nổi tiếng với dòng sông ngầm chảy xuyên qua lòng núi đá vôi, hệ thống thạch nhũ đa dạng và vẻ đẹp kỳ ảo. Du khách có thể đi thuyền trên sông Son để khám phá hang động.</p>
+								</div>
+							</div>
+
+							<hr class="highlight-divider">
+
+							<!-- Item 3 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/phongnha_dongthienduong.jpg" alt="Bên trong động Thiên Đường">
+								</div>
+								<div class="highlight-content">
+									<h3>Động Thiên Đường</h3>
+									<p>Được biết đến với chiều dài khảo sát khoảng 31,4 km. Hang sở hữu hệ thống thạch nhũ và măng đá có hình dáng phong phú, tạo nên không gian vô cùng ấn tượng.</p>
+								</div>
+							</div>
+
+							<hr class="highlight-divider">
+
+							<!-- Item 4 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/phongnha_dongtienson.jpg" alt="Bên trong động Tiên Sơn">
+								</div>
+								<div class="highlight-content">
+									<h3>Động Tiên Sơn</h3>
+									<p>Nổi bật với vẻ đẹp của những khối thạch nhũ, măng đá được hình thành qua hàng triệu năm. Hang động mang vẻ đẹp tự nhiên độc đáo, thu hút nhiều du khách tham quan.</p>
+								</div>
+							</div>
+							
+						</div>
+						<p><strong>4. Những điểm tham quan và trải nghiệm nổi bật</strong></p>
+						<p>Ngoài việc khám phá hang động, du khách còn có thể tham gia nhiều hoạt động du lịch sinh thái:</p>
+						<ul>
+							<li><strong>Suối Nước Moọc:</strong> Nổi bật với dòng nước xanh trong, những cánh rừng xanh mát và cảnh quan thiên nhiên yên bình.</li>
+							<li><strong>Sông Chày - Hang Tối:</strong> Khu vực có cảnh quan sông nước, núi đá vôi và hệ thống hang động độc đáo.</li>
+							<li><strong>Vườn thực vật:</strong> Nơi tìm hiểu các loài thực vật bản địa và giá trị sinh thái của rừng nhiệt đới.</li>
+							<li><strong>Khám phá thiên nhiên:</strong> Đi bộ trong rừng, tìm hiểu hệ động thực vật và quan sát cảnh quan núi đá vôi.</li>
+						</ul>
+						<p>Bên cạnh đó, du khách còn có thể tìm hiểu các di tích lịch sử gắn với tuyến đường Trường Sơn và cuộc kháng chiến chống Mỹ.</p>
+					</div>
+				
+					<div class="eco-card">
+						<h3>Vườn quốc gia Bạch Mã</h3>
+						<img src="assets/bachma_tutrencao.jpg" alt="Vườn quốc gia Bạch Mã từ trên cao">
+						<p>Vườn quốc gia Bạch Mã là một trong những khu bảo tồn thiên nhiên có giá trị đa dạng sinh học nổi bật của Việt Nam, nổi tiếng với những cánh rừng nhiệt đới và cận nhiệt đới xanh mát, hệ thống thác nước hùng vĩ, những dòng suối trong lành cùng nhiều loài động, thực vật quý hiếm.</p>
+						<p>Đặc biệt, Bạch Mã có khí hậu mát mẻ quanh năm, cảnh quan núi rừng trùng điệp và hệ sinh thái phong phú, đóng vai trò quan trọng trong công tác bảo tồn thiên nhiên và nghiên cứu khoa học tại khu vực miền Trung.</p>
+						<p><strong>1. Vị trí địa lý và lịch sử hình thành</strong></p>
+						<img src="assets/bachma_khungcanh.webp" alt="Hải Vọng Đài trên đỉnh Bạch Mã">
+						<ul>
+							<li><strong>Vị trí:</strong> Nằm trên dãy Trường Sơn Bắc, thuộc địa giới thành phố Huế và thành phố Đà Nẵng hiện nay.</li>
+							<li><strong>Thời gian thành lập:</strong> Ngày 15/7/1991, theo Quyết định số 214/CT của Chủ tịch Hội đồng Bộ trưởng.</li>
+							<li><strong>Diện tích:</strong> Khoảng 37.423 ha diện tích rừng và đất lâm nghiệp được giao quản lý.</li>
+							<li><strong>Đỉnh núi cao nhất:</strong> Đỉnh Bạch Mã, cao khoảng 1.450 m so với mực nước biển.</li>
+						</ul>
+						<p>Khu vực này từng được người Pháp phát triển thành một khu nghỉ dưỡng trên núi từ năm 1932 với hệ thống biệt thự phong cách Pháp. Với vị trí nằm giữa hai vùng khí hậu Bắc và Nam, Bạch Mã sở hữu điều kiện tự nhiên đặc biệt tạo nên sự đa dạng về thảm thực vật.</p>
+						<p><strong>2. Đặc điểm thiên nhiên và hệ sinh thái</strong></p>
+						<p>Bạch Mã sở hữu hệ sinh thái rừng nhiệt đới và cận nhiệt đới đặc trưng, với sự phân hóa của thảm thực vật theo độ cao địa hình, nhiệt độ và độ ẩm.</p>
+						<p>Một số đặc điểm nổi bật:</p>
+						<ul>
+							<li><strong>Địa hình:</strong> Chủ yếu là núi cao, rừng nhiệt đới, thung lũng, sông suối và các thác nước hùng vĩ.</li>
+							<li><strong>Thực vật:</strong> Ghi nhận 2.421 loài nấm và thực vật, tiêu biểu như Pơ mu, Dó bầu, Gụ lau, Gụ mật, Kim tuyến, Bảy lá một hoa.</li>
+							<li><strong>Động vật:</strong> Ghi nhận khoảng 1.728 loài động vật, tiêu biểu như Voọc chà vá chân nâu, Sao la, Tê tê, Cầy mực, Sói lửa, Gà lôi lam mào trắng, Trĩ sao.</li>
+						</ul>
+						<p>Sự đa dạng sinh học nổi bật này đã giúp Bạch Mã trở thành Vườn Di sản ASEAN (2022) và nằm trong vùng sinh thái Trung Trường Sơn được ưu tiên bảo tồn.</p>
+						<p><strong>3. Những điểm tham quan nổi bật</strong></p>
+						<p>Bạch Mã sở hữu nhiều địa điểm tham quan hấp dẫn, kết hợp giữa vẻ đẹp thiên nhiên hoang sơ và các công trình kiến trúc mang dấu ấn lịch sử.</p>
+						<div class="highlight-list">
+							<!-- Item 1 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/bachma_haivongdai.jpg" alt="Hải Vọng Đài">
+								</div>
+								<div class="highlight-content">
+									<h3>Hải Vọng Đài</h3>
+									<p>Nằm trên đỉnh Bạch Mã, đây là địa điểm lý tưởng để ngắm toàn cảnh núi rừng Trường Sơn, đầm Cầu Hai, vịnh Chân Mây, biển Đông và chiêm ngưỡng biển mây tuyệt đẹp.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 2 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/bachma_thacdoquyen.jpg" alt="Thác Đỗ Quyên">
+								</div>
+								<div class="highlight-content">
+									<h3>Thác Đỗ Quyên</h3>
+									<p>Thác nước hùng vĩ cao khoảng 300 m đổ xuống từ vách núi giữa không gian rừng xanh, gắn liền với loài hoa đỗ quyên nở rực rỡ quanh khu vực.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 3 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/bachma_nguho.jpg" alt="Ngũ Hồ">
+								</div>
+								<div class="highlight-content">
+									<h3>Ngũ Hồ</h3>
+									<p>Hệ thống gồm năm hồ nước tự nhiên nối tiếp nhau được hình thành từ dòng suối chảy qua những khối đá lớn với làn nước trong xanh, mát lạnh.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 4 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/bachma_bietthuco.jpg" alt="Biệt thự cổ Bạch Mã">
+								</div>
+								<div class="highlight-content">
+									<h3>Biệt thự cổ Bạch Mã</h3>
+									<p>Những công trình kiến trúc biệt thự từ thời Pháp thuộc xây dựng vào đầu thế kỷ XX với những bức tường phủ rêu phong giữa rừng cây cổ kính.</p>
+								</div>
+							</div>
+						</div>
+						<p><strong>4. Các hoạt động du lịch và trải nghiệm</strong></p>
+						<p>Du khách đến Bạch Mã có thể tham gia nhiều hoạt động du lịch sinh thái và trải nghiệm hấp dẫn:</p>
+						<ul>
+							<li><strong>Trekking xuyên rừng:</strong> Đi bộ khám phá các tuyến đường mòn và tìm hiểu hệ sinh thái rừng nhiệt đới.</li>
+							<li><strong>Khám phá thác nước và Ngũ Hồ:</strong> Tham quan thác Đỗ Quyên, thác Trĩ Sao và trải nghiệm đắm mình trong làn nước tự nhiên.</li>
+							<li><strong>Ngắm cảnh từ Hải Vọng Đài:</strong> Chiêm ngưỡng toàn cảnh núi rừng, biển cả và thung lũng từ đỉnh núi Bạch Mã.</li>
+							<li><strong>Quan sát động vật:</strong> Tìm hiểu đời sống các loài chim rừng và động vật hoang dã quý hiếm.</li>
+							<li><strong>Khám phá lịch sử:</strong> Tham quan các biệt thự cổ và tìm hiểu quá trình hình thành khu nghỉ dưỡng thời Pháp thuộc.</li>
+							<li><strong>Giáo dục môi trường:</strong> Tìm hiểu về đa dạng sinh học và các hoạt động bảo tồn thiên nhiên.</li>
+						</ul>
+					</div>
+
+					<div class="eco-card">
+						<h3>Khu bảo tồn thiên nhiên Sơn Trà</h3>
+						<img src="assets/sontra_tutrencao.jpg" alt="Bán đảo Sơn Trà từ trên cao">
+						<p>Khu bảo tồn thiên nhiên Sơn Trà là một trong những khu vực có giá trị sinh thái và đa dạng sinh học nổi bật của Việt Nam, nổi tiếng với những cánh rừng nhiệt đới xanh mát, hệ động thực vật phong phú, cảnh quan núi rừng kết hợp với biển cả và đặc biệt là sự hiện diện của loài voọc chà vá chân nâu quý hiếm.</p>
+						<p>Được mệnh danh là "lá phổi xanh" của thành phố Đà Nẵng, Sơn Trà đóng vai trò quan trọng trong việc bảo tồn đa dạng sinh học, bảo vệ môi trường sinh thái và định hướng phát triển du lịch bền vững.</p>
+						<p><strong>1. Vị trí địa lý và lịch sử hình thành</strong></p>
+						<img src="assets/sontra_vitri.jpg" alt="Toàn cảnh bán đảo Sơn Trà nhô ra biển Đông">
+						<ul>
+							<li><strong>Vị trí:</strong> Nằm ở phía Đông Bắc thành phố Đà Nẵng, nhô ra biển Đông với ba mặt giáp biển và một mặt nối với đất liền.</li>
+							<li><strong>Thời gian thành lập:</strong> Ngày 24/1/1977, theo Quyết định số 41/TTg của Thủ tướng Chính phủ.</li>
+							<li><strong>Diện tích:</strong> Khoảng 4.370 ha diện tích rừng tự nhiên.</li>
+							<li><strong>Đỉnh núi cao nhất:</strong> Đỉnh cao nhất của bán đảo đạt khoảng 696 m so với mực nước biển.</li>
+						</ul>
+						<p>Vị trí địa lý đặc biệt cùng địa hình núi cao nhô ra biển tạo nên cảnh quan thiên nhiên đa dạng, đưa Sơn Trà trở thành một trong những khu vực rừng tự nhiên quan trọng nhất của thành phố Đà Nẵng.</p>
+						<p><strong>2. Đặc điểm thiên nhiên và hệ sinh thái</strong></p>
+						<p>Sơn Trà sở hữu hệ sinh thái rừng nhiệt đới thường xanh kết hợp với môi trường biển và các vùng đất ngập nước ven biển độc đáo.</p>
+						<p>Một số đặc điểm nổi bật:</p>
+						<ul>
+							<li><strong>Địa hình:</strong> Chủ yếu là núi cao, rừng nhiệt đới, các thung lũng, suối tự nhiên và bãi biển ven bán đảo.</li>
+							<li><strong>Thực vật:</strong> Ghi nhận khoảng 1.010 loài thực vật bậc cao (thuộc 143 họ và 483 chi), tiêu biểu với các cây gỗ lớn, cây thuốc, phong lan rừng, cây bụi và dây leo.</li>
+							<li><strong>Động vật:</strong> Ghi nhận khoảng 366 loài động vật (thú, chim, bò sát, lưỡng cư, côn trùng), tiêu biểu như khỉ đuôi dài, khỉ vàng và đặc biệt là loài Voọc chà vá chân nâu.</li>
+						</ul>
+						<p><strong>3. Những điểm tham quan nổi bật</strong></p>
+						<p>Bán đảo Sơn Trà sở hữu nhiều địa điểm tham quan hấp dẫn, kết hợp giữa cảnh quan thiên nhiên hoang sơ, vẻ đẹp biển đảo và văn hóa tâm linh.</p>
+						<div class="highlight-list">
+							<!-- Item 1 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/sontra_chua.jpg" alt="Chùa Linh Ứng - Bãi Bụt">
+								</div>
+								<div class="highlight-content">
+									<h3>Chùa Linh Ứng - Bãi Bụt</h3>
+									<p>Công trình tâm linh nổi tiếng nhất Đà Nẵng với điểm nhấn là tượng Phật Quan Thế Âm cao 67 m hướng ra biển Đông, nằm giữa núi rừng và biển cả hùng vĩ.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 2 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/sontra_dinhbanco.jpg" alt="Đỉnh Bàn Cờ">
+								</div>
+								<div class="highlight-content">
+									<h3>Đỉnh Bàn Cờ</h3>
+									<p>Địa điểm nổi tiếng trên đỉnh núi cao với tượng Tiên ông đánh cờ, nơi du khách có thể thu vào tầm mắt toàn cảnh thành phố Đà Nẵng, biển Đông và các dãy núi xa.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 3 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/sontra_caydangannam.jpg" alt="Cây đa ngàn năm">
+								</div>
+								<div class="highlight-content">
+									<h3>Cây đa ngàn năm</h3>
+									<p>Cây cổ thụ độc đáo có thân lớn và hệ thống rễ phụ phát triển phức tạp, minh chứng cho sức sống lâu đời và sự phát triển tự nhiên của rừng Sơn Trà.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 4 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/sontra_vooc.jpg" alt="Voọc chà vá chân nâu">
+								</div>
+								<div class="highlight-content">
+									<h3>Quan sát Voọc chà vá chân nâu & Bãi Bụt</h3>
+									<p>Chiêm ngưỡng loài linh trưởng được mệnh danh "Nữ hoàng của các loài linh trưởng" và trải nghiệm không gian biển xanh trong lành tại Bãi Bụt, Bãi Tiên Sa.</p>
+								</div>
+							</div>
+						</div>
+						<p><strong>4. Các hoạt động du lịch và trải nghiệm</strong></p>
+						<p>Du khách đến Sơn Trà có thể trải nghiệm nhiều hoạt động gắn liền với thiên nhiên và văn hóa địa phương:</p>
+						<ul>
+							<li><strong>Tham quan cảnh quan:</strong> Thưởng ngoạn sự kết hợp tuyệt đẹp giữa rừng núi, biển cả và góc nhìn toàn cảnh thành phố Đà Nẵng.</li>
+							<li><strong>Du lịch tâm linh:</strong> Chiêm bái Chùa Linh Ứng Bãi Bụt và tìm hiểu nét đẹp kiến trúc, văn hóa Phật giáo.</li>
+							<li><strong>Quan sát động vật hoang dã:</strong> Tìm hiểu đời sống của quần thể hơn 1.300 cá thể Voọc chà vá chân nâu sinh sống trong môi trường tự nhiên.</li>
+							<li><strong>Chụp ảnh thiên nhiên:</strong> Ghi lại nét đẹp của cung đường ven núi, Bãi Bụt, Bãi biển Tiên Sa và Cây đa ngàn năm.</li>
+							<li><strong>Lưu ý bảo tồn:</strong> Tuân thủ các quy định bảo vệ rừng đặc dụng, không tự ý tham gia các tour du lịch sinh thái chưa được phê duyệt hoặc cấp phép.</li>
+						</ul>
+					</div>
+
+				</div>
+
+				<div>
+					<h2 id="mien-nam">Miền Nam</h2>
+					<div class="eco-card">
+						<h3>Khu dự trữ sinh quyển rừng ngập mặn Cần Giờ</h3>
+						<img src="assets/cangio_tutrencao.jpg" alt="Khu dự trữ sinh quyển rừng ngập mặn Cần Giờ từ trên cao">
+						<p>Khu Dự trữ sinh quyển rừng ngập mặn Cần Giờ là một trong những khu vực có giá trị sinh thái và đa dạng sinh học nổi bật nhất Việt Nam. Nơi đây nổi tiếng với những cánh rừng đước rộng lớn, hệ thống sông ngòi và kênh rạch chằng chịt cùng hệ động, thực vật phong phú.</p>
+						<p>Đặc biệt, Cần Giờ là Khu Dự trữ sinh quyển thế giới đầu tiên của Việt Nam được UNESCO công nhận, vào ngày 21/1/2000. Đây không chỉ là một khu vực có ý nghĩa quan trọng trong việc bảo tồn thiên nhiên mà còn được xem là lá phổi xanh, góp phần bảo vệ môi trường sinh thái của Thành phố Hồ Chí Minh.</p>
+						<p><strong>1. Vị trí địa lý và lịch sử hình thành</strong></p>
+						<img src="assets/cangio_rungngapman.jpg" alt="Rừng ngập mặn Cần Giờ">
+						<ul>
+							<li><strong>Vị trí:</strong> Nằm ở khu vực ven biển phía Đông Nam Thành phố Hồ Chí Minh, thuộc địa bàn Cần Giờ.</li>
+							<li><strong>Diện tích:</strong> Khoảng 75.740 ha.</li>
+							<li><strong>Đặc điểm địa hình:</strong> Chủ yếu là vùng đất ngập nước, bãi bồi ven biển, rừng ngập mặn và hệ thống sông ngòi, kênh rạch.</li>
+						</ul>
+						<p>Rừng ngập mặn Cần Giờ được hình thành trên vùng đất phù sa chịu ảnh hưởng của hệ thống sông Sài Gòn, sông Đồng Nai và các dòng chảy ven biển.</p>
+						<p>Trong chiến tranh, phần lớn diện tích rừng đã bị tàn phá nghiêm trọng bởi chất độc hóa học và bom đạn. Từ năm 1978, công cuộc khôi phục rừng được triển khai với quy mô lớn, thông qua việc trồng lại cây ngập mặn và phục hồi hệ sinh thái tự nhiên.</p>
+						<p>Sau nhiều năm nỗ lực, Cần Giờ đã phục hồi thành một hệ sinh thái rừng ngập mặn rộng lớn, có giá trị bảo tồn đặc biệt.</p>
+						<p><strong>2. Đặc điểm thiên nhiên và hệ sinh thái</strong></p>
+						<p>Cần Giờ sở hữu hệ sinh thái rừng ngập mặn nhiệt đới đặc trưng, được hình thành trong môi trường nước lợ, chịu ảnh hưởng thường xuyên của thủy triều và sự giao thoa giữa nước sông với nước biển.</p>
+						<p>Một số điểm nổi bật:</p>
+						<ul>
+							<li><strong>Thảm thực vật:</strong> Rừng ngập mặn Cần Giờ có khoảng 296 loài thực vật, trong đó nổi bật là các loài:</li>
+							<li><strong>Hệ động vật:</strong> Theo số liệu thống kê được đăng trên Trang thông tin quốc gia về bảo tồn thiên nhiên và đa dạng sinh học, Cần Giờ có khoảng 1.021 loài động vật.</li>
+						</ul>
+						<p><strong>3. Những địa điểm tham quan nổi bật</strong></p>
+						<p>Cần Giờ không chỉ có giá trị về mặt bảo tồn mà còn là địa điểm du lịch sinh thái hấp dẫn với nhiều cảnh quan thiên nhiên và di tích lịch sử.</p>
+						<div class="highlight-list">
+							
+							<!-- Item 1 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/cangio_thapcanh.jpg" alt="Tháp quan sát tại Khu du lịch sinh thái Vàm Sát">
+								</div>
+								<div class="highlight-content">
+									<h3>Khu du lịch sinh thái Vàm Sát</h3>
+									<p>Là một trong những khu du lịch sinh thái tiêu biểu của Cần Giờ. Du khách có thể khám phá rừng ngập mặn, quan sát chim, tìm hiểu hệ sinh thái đầm dơi và ngắm toàn cảnh rừng từ tháp Tang Bồng.</p>
+								</div>
+							</div>
+
+							<hr class="highlight-divider">
+
+							<!-- Item 2 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/cangio_daokhi.jpg" alt="Khỉ tại đảo khỉ">
+								</div>
+								<div class="highlight-content">
+									<h3>Đảo Khỉ</h3>
+									<p>Là khu vực có nhiều khỉ đuôi dài sinh sống trong môi trường tự nhiên và bán hoang dã. Đây là địa điểm thu hút du khách muốn tìm hiểu về đời sống của động vật trong rừng ngập mặn.</p>
+								</div>
+							</div>
+
+							<hr class="highlight-divider">
+
+							<!-- Item 3 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/cangio_ditichcachmang.jpg" alt="Khu du lịch sinh thái Vàm Sát từ trên cao">
+								</div>
+								<div class="highlight-content">
+									<h3>Khu căn cứ cách mạng Rừng Sác</h3>
+									<p>Là di tích lịch sử gắn liền với hoạt động chiến đấu của lực lượng Đặc công Rừng Sác trong kháng chiến chống Mỹ. Nơi đây giúp du khách hiểu thêm về lịch sử đấu tranh của quân và dân miền Nam.</p>
+								</div>
+							</div>
+
+							<hr class="highlight-divider">
+
+							<!-- Item 4 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/cangio_daothachan.jpg" alt="Đảo Thạch An từ trên cao">
+								</div>
+								<div class="highlight-content">
+									<h3>Đảo Thạnh An</h3>
+									<p>Là khu vực đảo ven biển gắn liền với đời sống của cộng đồng ngư dân. Nơi đây nổi bật với cảnh quan sông nước, hoạt động đánh bắt thủy sản và nét sinh hoạt bình dị của người dân địa phương.</p>
+								</div>
+							</div>
+							
+						</div>
+						<p><strong>4. Những điểm tham quan và trải nghiệm nổi bật</strong></p>
+						<p>Khi đến Cần Giờ, du khách có thể tham gia nhiều hoạt động gắn liền với thiên nhiên:</p>
+						<ul>
+							<li><strong>Tham quan rừng ngập mặn:</strong> Đi thuyền qua các con sông, kênh rạch để quan sát hệ sinh thái rừng.</li>
+							<li><strong>Quan sát động vật hoang dã:</strong> Tìm hiểu đời sống của các loài chim, khỉ và các sinh vật đặc trưng.</li>
+							<li><strong>Chèo thuyền và khám phá sông nước:</strong> Trải nghiệm cảnh quan tự nhiên giữa những cánh rừng đước.</li>
+							<li><strong>Du lịch lịch sử:</strong> Tìm hiểu về căn cứ cách mạng Rừng Sác và những câu chuyện lịch sử gắn với vùng đất này.</li>
+							<li><strong>Tìm hiểu văn hóa địa phương:</strong> Khám phá đời sống ngư dân, nghề đánh bắt thủy sản và các nét văn hóa đặc trưng của vùng ven biển Nam Bộ.</li>
+						</ul>
+						<p>Những hoạt động này góp phần phát triển du lịch sinh thái, đồng thời nâng cao nhận thức của cộng đồng về giá trị của hệ sinh thái rừng ngập mặn.</p>
+					</div>
+
+					<div class="eco-card">
+						<h3>Khu du lịch sinh thái Cồn Phụng</h3>
+						<img src="assets/conphung_tutrencao.jpg" alt="Khu du lịch sinh thái Cồn Phụng từ trên cao">
+						<p>Khu du lịch sinh thái Cồn Phụng là một trong những điểm du lịch sinh thái nổi tiếng của vùng Đồng bằng sông Cửu Long, được biết đến với cảnh quan sông nước hữu tình, những vườn cây ăn trái xanh mát, hàng dừa đặc trưng của miền Tây cùng các hoạt động trải nghiệm văn hóa và đời sống dân gian Nam Bộ.</p>
+						<p>Đặc biệt, Cồn Phụng còn nổi tiếng với khu di tích Đạo Dừa - một công trình mang dấu ấn văn hóa, tín ngưỡng độc đáo gắn liền với nhân vật Nguyễn Thành Nam, góp phần gìn giữ những nét văn hóa truyền thống và làng nghề thủ công đặc trưng của vùng đất xứ Dừa.</p>
+						<p><strong>1. Vị trí địa lý và lịch sử hình thành</strong></p>
+						<img src="assets/conphung_songnuoc.jpg" alt="Sông nước ở Cồn Phụng">
+						<ul>
+							<li><strong>Vị trí:</strong> Nằm trên một cù lao giữa sông Tiền, thuộc xã Phú Túc, tỉnh Vĩnh Long (trước năm 2025 thuộc xã Tân Thạch, huyện Châu Thành, tỉnh Bến Tre).</li>
+							<li><strong>Diện tích:</strong> Khoảng 50 ha theo thông tin của Cục Du lịch Quốc gia Việt Nam.</li>
+							<li><strong>Địa hình:</strong> Chủ yếu là đất phù sa bồi đắp bởi sông Tiền, với vườn cây ăn trái, vườn dừa, hệ thống kênh rạch và các khu dân cư ven sông.</li>
+							<li><strong>Tên gọi & Lịch sử:</strong> Là một trong bốn cồn thuộc khu vực Tứ Linh (Long, Lân, Quy, Phụng). Ban đầu gọi là Cồn Tân Vinh, sau gắn liền với câu chuyện tìm thấy chiếc chén cổ có hình chim phụng nên đổi tên thành Cồn Phụng.</li>
+						</ul>
+						<p>Cồn Phụng được hình thành qua quá trình bồi đắp phù sa lâu dài của sông Tiền, ngày nay trở thành một trong những điểm du lịch sinh thái tiêu biểu của vùng đất xứ Dừa.</p>
+						<p><strong>2. Đặc điểm thiên nhiên và hệ sinh thái</strong></p>
+						<p>Cồn Phụng mang đặc trưng của hệ sinh thái cù lao sông nước miền Tây Nam Bộ, với đất phù sa màu mỡ, nguồn nước dồi dào và khí hậu nhiệt đới gió mùa.</p>
+						<p>Một số đặc điểm nổi bật:</p>
+						<ul>
+							<li><strong>Đặc điểm môi trường:</strong> Đất đai chủ yếu là phù sa màu mỡ, hệ thống sông Tiền và kênh rạch bao quanh cung cấp nguồn nước dồi dào cho trồng trọt và sinh hoạt.</li>
+							<li><strong>Thực vật:</strong> Nổi bật với rừng dừa bạt ngàn, dừa nước mọc dọc các kênh rạch cùng phong phú các loại cây ăn trái như xoài, nhãn, chôm chôm, mít.</li>
+							<li><strong>Hệ sinh thái thủy sinh:</strong> Môi trường sông nước tạo điều kiện thuận lợi cho các loài cá, tôm và sinh vật thủy sinh sinh sống và phát triển.</li>
+						</ul>
+						<p><strong>3. Những điểm tham quan nổi bật</strong></p>
+						<p>Cồn Phụng sở hữu nhiều địa điểm tham quan mang giá trị văn hóa, lịch sử và kiến trúc độc đáo.</p>
+						<div class="highlight-list">
+							<!-- Item 1 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/conphung_ditich.jpg" alt="Khu di tích Đạo Dừa">
+								</div>
+								<div class="highlight-content">
+									<h3>Khu di tích Đạo Dừa</h3>
+									<p>Địa điểm nổi tiếng nhất tại Cồn Phụng gắn liền với Nguyễn Thành Nam (ông Đạo Dừa), lưu giữ nhiều công trình kiến trúc độc đáo phản ánh tư tưởng hòa bình.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 2 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/conphung_thaphoabinh.jpg" alt="Tháp Hòa Bình">
+								</div>
+								<div class="highlight-content">
+									<h3>Tháp Hòa Bình (Cửu Trùng Đài)</h3>
+									<p>Công trình kiến trúc nổi bật với hình thức trang trí họa tiết rồng, phượng và các mảnh sành sứ ghép thành hoa văn độc đáo.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 3 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/conphung_cososanxuatkeodua.jpg" alt="Cơ sở sản xuất kẹo dừa">
+								</div>
+								<div class="highlight-content">
+									<h3>Cơ sở sản xuất kẹo dừa</h3>
+									<p>Nơi du khách tìm hiểu quy trình chế biến kẹo dừa đặc sản Bến Tre từ khâu chuẩn bị nguyên liệu, nấu, cắt đến đóng gói.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 4 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/conphung_langnghethucong.jpg" alt="Làng nghề thủ công dừa">
+								</div>
+								<div class="highlight-content">
+									<h3>Làng nghề thủ công & Vườn cây ăn trái</h3>
+									<p>Trưng bày các sản phẩm chế tác từ thân, gáo, vỏ dừa cùng khu vườn miệt vườn trồng nhiều loại trái cây nhiệt đới.</p>
+								</div>
+							</div>
+						</div>
+						<p><strong>4. Các hoạt động du lịch và trải nghiệm</strong></p>
+						<p>Du khách đến Cồn Phụng có thể tham gia nhiều hoạt động du lịch trải nghiệm gắn liền với đời sống sông nước miền Tây:</p>
+						<ul>
+							<li><strong>Đi thuyền & Chèo xuồng ba lá:</strong> Thưởng ngoạn sông Tiền và di chuyển trên các kênh rạch nhỏ dưới tán dừa nước.</li>
+							<li><strong>Tham quan bằng xe ngựa:</strong> Khám phá đường làng, vườn cây ăn trái và không gian miệt vườn.</li>
+							<li><strong>Thưởng thức đặc sản & Đờn ca tài tử:</strong> Thưởng thức trái cây tươi, trà mật ong và nghệ thuật đờn ca tài tử Nam Bộ.</li>
+							<li><strong>Tham quan làng nghề:</strong> Tìm hiểu quy trình làm kẹo dừa và chế tác đồ thủ công mỹ nghệ từ dừa.</li>
+							<li><strong>Trải nghiệm hoạt động dân gian:</strong> Tham gia tát mương bắt cá và tìm hiểu nhịp sống bình dị của người dân vùng sông nước.</li>
+						</ul>
+					</div>
+
+					<div class="eco-card">
+						<h3>Vườn quốc gia Cát Tiên</h3>
+						<img src="assets/cattien_tutrencao.jpg" alt="Vườn quốc gia Cát Tiên từ trên cao">
+						<p>Vườn quốc gia Cát Tiên là một trong những khu bảo tồn thiên nhiên có giá trị đa dạng sinh học nổi bật nhất Việt Nam, nổi tiếng với những cánh rừng nhiệt đới rộng lớn, hệ thống sông suối và đầm lầy tự nhiên cùng sự phong phú của các loài động, thực vật hoang dã.</p>
+						<p>Đặc biệt, Cát Tiên là nơi sinh sống của nhiều loài động vật quý hiếm như voi châu Á, vượn đen má vàng, chà vá chân đen và cá sấu Xiêm. Nơi đây sở hữu nhiều danh hiệu quốc tế quan trọng như Khu Dự trữ sinh quyển thế giới và vùng đất ngập nước Ramsar Bàu Sấu.</p>
+						<p><strong>1. Vị trí địa lý và lịch sử hình thành</strong></p>
+						<img src="assets/cattien_thiennhien.jpg" alt="Thiên nhiên trong Cát Tiên">
+						<ul>
+							<li><strong>Vị trí:</strong> Nằm ở khu vực Đông Nam Bộ chuyển tiếp lên Nam Tây Nguyên, thuộc địa giới thành phố Đồng Nai và tỉnh Lâm Đồng (trước năm 2025 thuộc địa giới ba tỉnh Đồng Nai, Lâm Đồng và Bình Phước).</li>
+							<li><strong>Thời gian thành lập:</strong> Ngày 13/1/1992 (khu vực được đưa vào diện bảo tồn từ năm 1976 và thành lập rừng cấm năm 1978).</li>
+							<li><strong>Diện tích:</strong> Hơn 82.000 ha theo thông tin công bố chính thức.</li>
+							<li><strong>Địa hình:</strong> Rừng nhiệt đới, đồi thấp, đồng cỏ, sông suối, thác nước và các vùng đất ngập nước.</li>
+						</ul>
+						<p>Hiện nay, Vườn quốc gia Cát Tiên được quản lý thống nhất bởi UBND thành phố Đồng Nai phối hợp với tỉnh Lâm Đồng, đóng vai trò hạt nhân trong công tác bảo vệ tài nguyên rừng và hệ sinh thái tự nhiên tại khu vực phía Nam.</p>
+						<p><strong>2. Đặc điểm thiên nhiên và hệ sinh thái</strong></p>
+						<p>Cát Tiên sở hữu hệ sinh thái rừng nhiệt đới ẩm đặc trưng với sự kết hợp đa dạng giữa rừng lá rộng thường xanh, rừng nửa rụng lá, rừng hỗn giao gỗ tre nứa và hệ sinh thái đất ngập nước.</p>
+						<p>Một số đặc điểm nổi bật:</p>
+						<ul>
+							<li><strong>Đa dạng thảm thực vật:</strong> Ghi nhận khoảng 1.655 loài thực vật bậc cao, tiêu biểu với cây Dầu rái, Gõ đỏ, Giáng hương, Bằng lăng và các cây Tung cổ thụ.</li>
+							<li><strong>Hệ động vật phong phú:</strong> Ghi nhận khoảng 1.729 loài động vật, bao gồm Voi châu Á, Vượn đen má vàng, Chà vá chân đen, Cá sấu Xiêm, Bò tót và hơn 100 loài có tên trong Sách đỏ Việt Nam.</li>
+							<li><strong>Danh hiệu uy tín:</strong> Được công nhận là Khu Dự trữ sinh quyển thế giới (2001), Khu Ramsar Bàu Sấu (2005) và là vườn quốc gia đầu tiên tại Việt Nam gia nhập Danh lục Xanh IUCN (2024).</li>
+						</ul>
+						<p><strong>3. Những điểm tham quan nổi bật</strong></p>
+						<p>Cát Tiên sở hữu nhiều địa điểm tham quan hấp dẫn, kết hợp giữa cảnh quan hoang sơ, hệ sinh thái đa dạng và các giá trị văn hóa bản địa.</p>
+						<div class="highlight-list">
+							<!-- Item 1 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/cattien_bausau.jpg" alt="Bàu Sấu">
+								</div>
+								<div class="highlight-content">
+									<h3>Bàu Sấu (Khu Ramsar)</h3>
+									<p>Vùng đất ngập nước nổi tiếng thế giới được công nhận là khu Ramsar năm 2005, môi trường sống tự nhiên của loài cá sấu Xiêm cùng vô số loài chim nước và thủy sinh quý hiếm.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 2 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/cattien_cothu.jpg" alt="Cây Tung cổ thụ">
+								</div>
+								<div class="highlight-content">
+									<h3>Cây Tung cổ thụ</h3>
+									<p>Cây cổ thụ đại thụ nổi bật với bộ rễ khổng lồ bạnh rộng trên mặt đất như những bức tường đá, thể hiện sức sống trường tồn của rừng nguyên sinh nhiệt đới.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 3 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/cattien_daotien.jpg" alt="Đảo Tiên">
+								</div>
+								<div class="highlight-content">
+									<h3>Đảo Tiên & Khu cứu hộ linh trưởng</h3>
+									<p>Khu vực chuyên tiếp nhận, cứu hộ và phục hồi các loài linh trưởng quý hiếm như vượn đen má vàng, voọc chà vá trước khi thả về với tự nhiên.</p>
+								</div>
+							</div>
+							<hr class="highlight-divider">
+							<!-- Item 4 -->
+							<div class="highlight-item">
+								<div class="highlight-img-box">
+									<img src="assets/cattien_langvanhoa.jpg" alt="Làng văn hóa Tà Lài">
+								</div>
+								<div class="highlight-content">
+									<h3>Làng văn hóa Tà Lài & Ghềnh Bến Cự</h3>
+									<p>Nơi du khách trải nghiệm không gian văn hóa truyền thống của người Mạ, người S'Tiêng kết hợp thưởng ngoạn cảnh quan sông nước hoang sơ tại Ghềnh Bến Cự.</p>
+								</div>
+							</div>
+						</div>
+						<p><strong>4. Các hoạt động du lịch và trải nghiệm</strong></p>
+						<p>Du khách đến Cát Tiên có thể tham gia nhiều hoạt động du lịch sinh thái và khám phá thiên nhiên ấn tượng:</p>
+						<ul>
+							<li><strong>Trekking xuyên rừng:</strong> Trải nghiệm tuyến đi bộ khoảng 5 km vào khu vực Bàu Sấu, chiêm ngưỡng thảm thực vật rừng nguyên sinh.</li>
+							<li><strong>Xem động vật hoang dã ban đêm:</strong> Tour đêm bằng xe chuyên dụng quan sát các loài thú như nai, mễn, cầy đi kiếm ăn trong môi trường tự nhiên.</li>
+							<li><strong>Đạp xe trong rừng:</strong> Tận hưởng không gian xanh mát và bầu không khí trong lành dọc các cung đường rừng.</li>
+							<li><strong>Quan sát chim (Bird watching):</strong> Tìm hiểu phong phú các loài chim rừng và chim nước đặc hữu.</li>
+							<li><strong>Du lịch giáo dục & Cứu hộ:</strong> Khám phá các khu bảo tồn, nâng cao nhận thức về công tác bảo vệ động vật hoang dã.</li>
+							<li><strong>Giao lưu văn hóa bản địa:</strong> Tìm hiểu nếp sống, kiến trúc nhà truyền thống của đồng bào Mạ và S'Tiêng tại Tà Lài.</li>
+						</ul>
+					</div>
+
+				</div>
+			</div>
+
+			<section class="booking-tips-section container" id="kinh-nghiem">
+				<div class="section-header-center">
+					<h2>3. Kinh Nghiệm Đặt Tour Du Lịch</h2>
+					<p>6 bước chuẩn bị thông minh giúp chuyến đi sinh thái của bạn an toàn, tiết kiệm và trọn vẹn nhất.</p>
+				</div>
+
+				<div class="tips-grid">
+					
+					<!-- Bước 1 -->
+					<div class="eco-card tip-card">
+						<div class="tip-header">
+							<span class="tip-step">01</span>
+							<h3>Lựa chọn tour phù hợp</h3>
+						</div>
+						<ul class="tip-list">
+							<li>Xác định địa điểm, thời gian và mục đích chuyến đi.</li>
+							<li>Chọn tour phù hợp với ngân sách và số lượng thành viên.</li>
+							<li>Tham khảo lịch trình và so sánh nhiều đơn vị tổ chức.</li>
+						</ul>
+					</div>
+
+					<!-- Bước 2 -->
+					<div class="eco-card tip-card">
+						<div class="tip-header">
+							<span class="tip-step">02</span>
+							<h3>Kiểm tra thông tin tour</h3>
+						</div>
+						<ul class="tip-list">
+							<li>Xem rõ lịch trình, phương tiện di chuyển và nơi lưu trú.</li>
+							<li>Kiểm tra các dịch vụ đã bao gồm và chưa bao gồm.</li>
+							<li>Xác nhận thời gian, địa điểm khởi hành và kết thúc.</li>
+						</ul>
+					</div>
+
+					<!-- Bước 3 -->
+					<div class="eco-card tip-card">
+						<div class="tip-header">
+							<span class="tip-step">03</span>
+							<h3>Tìm hiểu đơn vị tổ chức</h3>
+						</div>
+						<ul class="tip-list">
+							<li>Ưu tiên công ty du lịch uy tín, có thông tin rõ ràng.</li>
+							<li>Tham khảo đánh giá từ khách hàng trước đó.</li>
+							<li>Kiểm tra thông tin liên hệ và chính sách chăm sóc khách hàng.</li>
+						</ul>
+					</div>
+
+					<!-- Bước 4 -->
+					<div class="eco-card tip-card">
+						<div class="tip-header">
+							<span class="tip-step">04</span>
+							<h3>Kiểm tra giá cả và chi phí</h3>
+						</div>
+						<ul class="tip-list">
+							<li>So sánh giá giữa các đơn vị cung cấp tour.</li>
+							<li>Hỏi rõ các khoản phụ thu và chi phí phát sinh.</li>
+							<li>Không nên chỉ lựa chọn tour có giá rẻ nhất.</li>
+						</ul>
+					</div>
+
+					<!-- Bước 5 -->
+					<div class="eco-card tip-card">
+						<div class="tip-header">
+							<span class="tip-step">05</span>
+							<h3>Xác nhận đặt tour & thanh toán</h3>
+						</div>
+						<ul class="tip-list">
+							<li>Đọc kỹ điều khoản trước khi thanh toán.</li>
+							<li>Kiểm tra chính sách hủy, đổi lịch và hoàn tiền.</li>
+							<li>Giữ hóa đơn, biên nhận và xác nhận đặt tour.</li>
+						</ul>
+					</div>
+
+					<!-- Bước 6 -->
+					<div class="eco-card tip-card">
+						<div class="tip-header">
+							<span class="tip-step">06</span>
+							<h3>Chuẩn bị trước chuyến đi</h3>
+						</div>
+						<ul class="tip-list">
+							<li>Theo dõi dự báo thời tiết tại điểm đến.</li>
+							<li>Chuẩn bị giấy tờ, hành lý và vật dụng cần thiết.</li>
+							<li>Lưu thông tin liên hệ của hướng dẫn viên và công ty du lịch.</li>
+						</ul>
+					</div>
+
+				</div>
+
+				<div class="eco-callout-note">
+					<div class="callout-icon">💡</div>
+					<div class="callout-content">
+						<strong>Lưu ý quan trọng:</strong>
+						<p>Hãy tìm hiểu kỹ thông tin, lựa chọn đơn vị uy tín và xác nhận đầy đủ các điều khoản trước khi đặt tour. Điều này giúp hạn chế rủi ro, tránh chi phí phát sinh và đảm bảo chuyến đi an toàn, thuận lợi.</p>
+					</div>
+				</div>
+			</section>
+
+
+
+		</main>
+		<!-- Footer Đồng Bộ -->
+		<footer class="eco-footer">
+		<div class="footer-container">
+			<div class="footer-col">
+			<h3>🌿 EcoTravel</h3>
+			<p>Hành trình chữa lành và kết nối con người với thiên nhiên Việt Nam thông qua du lịch bền vững.</p>
+			</div>
+
+			<div class="footer-col">
+			<h4>Liên Hệ</h4>
+			<p>📍 65 Nguyễn Du, Sài Gòn, Hồ Chí Minh, Việt Nam</p>
+			<p>📞 Hotline: 0912 345 678</p>
+			<p>✉️ Email: contact@ecotravel.vn</p>
+			</div>
+		</div>
+		
+		<div class="footer-bottom">
+			<p>© 2026 EcoTravel. All rights reserved. Thiết kế du lịch sinh thái bền vững.</p>
+		</div>
+		</footer>
+	</body>
+</html>
